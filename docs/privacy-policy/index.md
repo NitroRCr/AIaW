@@ -1,15 +1,17 @@
 # Privacy Policy
 
-**Effective Date:** 2025-09-10
+**Effective Date:** 2026-12-11
 
-This Privacy Policy describes how NitroRCr ("we," "us," or "our") collects, uses, and protects your information when you use AIaW (the "Service"), including our official website at [aiaw.app](https://aiaw.app) and our officially built client applications.
+This Privacy Policy describes how **Krytro LLC** ("we," "us," or "our") collects, uses, and protects your information when you use AIaW (the "Service"), including our official website at [aiaw.app](https://aiaw.app) and our officially built client applications.
 
 **Note:** This policy applies only to our official deployments and builds. If you deploy or compile AIaW from source code yourself, you are not using our services and this policy does not apply to your self-hosted instance.
 
 ## 1. Contact Information
 
-- **Developer:** NitroRCr
-- **GitHub:** https://github.com/NitroRCr
+- **Operator:** Krytro LLC
+- **Address:** 30 N Gould St Ste N, Sheridan, Sheridan County, WY 82801, United States
+- **Website:** https://krytro.com
+- **GitHub:** https://github.com/KrytroLLC
 - **Email:** i@krytro.com
 
 For any privacy-related questions or concerns, please contact us at the email address above.
@@ -135,6 +137,8 @@ AIaW is an open-source project. The source code is publicly available at https:/
 
 If you have any questions, concerns, or requests regarding this Privacy Policy or your personal information, please contact us at:
 
+- **Company:** Krytro LLC
+- **Address:** 30 N Gould St Ste N, Sheridan, Sheridan County, WY 82801, United States
 - **Email:** i@krytro.com
 - **GitHub Issues:** https://github.com/NitroRCr/AIaW/issues
 

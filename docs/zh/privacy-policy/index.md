@@ -1,15 +1,17 @@
 # 隐私政策
 
-**生效日期：** 2025年9月10日
+**生效日期：** 2026年12月11日
 
-本隐私政策描述了当您使用 AIaW（以下简称"服务"），包括我们的官方网站 aiaw.app 以及我们官方构建的客户端应用程序时，NitroRCr（"我们"或"我们的"）如何收集、使用和保护您的信息。
+本隐私政策描述了当您使用 AIaW（以下简称"服务"），包括我们的官方网站 aiaw.app 以及我们官方构建的客户端应用程序时，**Krytro LLC**（"我们"或"我们的"）如何收集、使用和保护您的信息。
 
 **注意：** 本政策仅适用于我们的官方部署和构建版本。如果您自行从源代码部署或编译 AIaW，则不属于使用我们的服务，本政策不适用于您自托管的实例。
 
 ## 1. 联系方式
 
-- **开发者：** NitroRCr
-- **GitHub：** https://github.com/NitroRCr
+- **运营主体：** Krytro LLC
+- **地址：** 30 N Gould St Ste N, Sheridan, Sheridan County, WY 82801, United States
+- **官网：** https://krytro.com
+- **GitHub：** https://github.com/KrytroLLC
 - **邮箱：** i@krytro.com
 
 如有任何与隐私相关的问题或疑虑，请通过上述邮箱地址与我们联系。
@@ -137,6 +139,8 @@ AIaW 是一个开源项目。源代码公开于 https://github.com/NitroRCr/AIaW
 
 如果您对本隐私政策或您的个人信息有任何疑问、疑虑或请求，请通过以下方式联系我们：
 
+- **运营主体：** Krytro LLC
+- **地址：** 30 N Gould St Ste N, Sheridan, Sheridan County, WY 82801, United States
 - **邮箱：** i@krytro.com
 - **GitHub Issues：** https://github.com/NitroRCr/AIaW/issues
 
